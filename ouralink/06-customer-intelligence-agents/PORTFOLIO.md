@@ -14,3 +14,8 @@ A multi-agent system that turns raw customer feedback into evidence-backed produ
 - **Stack:** Python 3.11, FastAPI, Streamlit, Postgres + pgvector, Alembic, pytest, GitHub Actions.
 
 Start with [`docs/architecture.md`](docs/architecture.md).
+
+## Walkthrough and screenshots
+
+- [`VIDEO_SCRIPT.md`](VIDEO_SCRIPT.md): a 2½-minute walkthrough script with timings, on-screen actions and a shot list.
+- [`scripts/capture_screenshots.mjs`](scripts/capture_screenshots.mjs): captures all seven dashboard pages into `docs/screenshots/` once the app is running locally with real ingested data. The screenshots will be added here after that run. None are mocked.

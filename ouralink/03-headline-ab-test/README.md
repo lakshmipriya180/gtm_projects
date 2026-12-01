@@ -3,6 +3,10 @@
 - **A:** "Running a family shouldn't live in one person's head."
 - **B:** "Build a family life that feels more connected, together."
 
+| Variant A | Variant B | Variant B on iPhone 13 |
+|---|---|---|
+| ![A](screenshots/variant-a.png) | ![B](screenshots/variant-b.png) | ![B mobile](screenshots/variant-b-mobile.png) |
+
 ## How it works
 
 1. **Assignment at the edge** ([`middleware.ts`](src/middleware.ts)):

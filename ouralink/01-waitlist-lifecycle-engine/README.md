@@ -2,6 +2,12 @@
 
 The full path from signup to beta, with consent and idempotency built into the database.
 
+## Screenshots (live site)
+
+| Waitlist page | Inline validation | Mental-load quiz (lead magnet) |
+|---|---|---|
+| ![Waitlist page](screenshots/join-page.png) | ![Validation](screenshots/join-validation.png) | ![Quiz](screenshots/quiz.png) |
+
 ## Flow
 
 | Step | Page / job | Email | Guard |
