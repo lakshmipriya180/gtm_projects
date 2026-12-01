@@ -1,0 +1,17 @@
+{
+  "skill_name": "case-study-outline",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "I'm prepping content for my consulting prospects. Can you turn 'how startups reduce employee burnout with 4-day work weeks' into a case study outline I can draft from?",
+      "expected_output": "A markdown file with the 7-section case study structure (Executive Snapshot through Call to Action), real cited sources with URLs, quantified findings, plus a 120-180 word draft introduction.",
+      "files": [],
+      "assertions": [
+        "Outline contains all 7 skill sections (Executive Snapshot, Background, Challenge, Approach, Results, Lessons, Call to Action)",
+        "At least 5 cited sources with URLs",
+        "Includes a 'Draft Introduction' prose section",
+        "Contains quantified metrics (% figures)"
+      ]
+    }
+  ]
+}

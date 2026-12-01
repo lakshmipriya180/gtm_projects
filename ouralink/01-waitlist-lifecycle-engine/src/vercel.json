@@ -1,0 +1,6 @@
+{
+  "crons": [
+    { "path": "/api/cron/journeys", "schedule": "0 14 * * *" },
+    { "path": "/api/cron/hubspot", "schedule": "30 13 * * *" }
+  ]
+}

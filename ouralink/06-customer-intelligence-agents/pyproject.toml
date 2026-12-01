@@ -1,0 +1,95 @@
+[project]
+name = "ouralink-parent-intelligence-platform"
+version = "0.1.0"
+description = "Ouralink's internal product/customer intelligence platform (codename: Parent Intelligence Platform)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "langgraph>=0.2.45",
+    "langchain-core>=0.3.15",
+    "litellm>=1.52",
+    "sqlalchemy>=2.0",
+    "alembic>=1.13",
+    "psycopg[binary]>=3.2",
+    "pgvector>=0.3.6",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "sentence-transformers>=3.2",
+    "pandas>=2.2",
+    "duckdb>=1.1",
+    "praw>=7.7",
+    "python-docx>=1.1",
+    "pypdf>=5.0",
+    "streamlit>=1.39",
+    "httpx>=0.27",
+    "python-multipart>=0.0.12",
+    "jinja2>=3.1",
+    "structlog>=24.4",
+    "tenacity>=9.0",
+    "markdown>=3.7",
+    "fpdf2>=2.8",
+    "feedparser>=6.0",
+    "pyjwt[crypto]>=2.9",
+    "google-api-python-client>=2.149",
+    "google-auth>=2.35",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "pytest-cov>=6.0",
+    "ruff>=0.7",
+    "black>=24.10",
+    "mypy>=1.13",
+    "pre-commit>=4.0",
+    "faiss-cpu>=1.9",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+# CPU-only torch — this is a small internal tool embedding short text snippets, not training
+# models. Pulling GPU/CUDA wheels would add gigabytes of unused nvidia-* packages.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+# E501: line length handled by black. B008: Depends(...) in argument defaults is the standard
+# FastAPI dependency-injection pattern, not a real bug.
+ignore = ["E501", "B008"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+disallow_untyped_defs = false
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.coverage.run]
+source = ["src"]
