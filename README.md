@@ -8,8 +8,6 @@ Each project here is a working system running in production or ready to switch o
 
 Ouralink is a shared family space for couples. It makes the invisible work of running a family (noticing, planning, following up) visible, so partners can share it and feel appreciated for it. When I started, it had a waitlist of 117 people who had never been emailed, no CRM, no attribution and no way to tell which messages worked.
 
-**[Read the case study →](ouralink/README.md)**
-
 | # | Project | What it does | Stack |
 |---|---|---|---|
 | 01 | [Waitlist lifecycle engine](ouralink/01-waitlist-lifecycle-engine) | Signup, double opt-in, survey, beta qualification and lifecycle emails, with idempotent sends and consent built in | Next.js, Supabase (Postgres, RLS, RPCs), Resend, Vercel Cron |
