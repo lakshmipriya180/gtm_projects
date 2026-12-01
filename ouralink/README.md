@@ -61,7 +61,12 @@ flowchart LR
   - **Measurement:** the dashboard and the A/B test.
   - **Tested end to end:** the survey reminder.
   - **Verified:** every path was checked with test addresses and rolled-back database tests, including the 20-a-day cap, no double sends, and exclusions.
-- **Built, waiting on the founder:** the re-permission email is switched off until the founder starts it in the CRM. Funnel numbers (confirmation rate, survey completion, beta candidates) will be published here once real people have moved through it.
+- **Re-permission send started on 1 December 2026:**
+  - **First batch:** 20 of 114 eligible people emailed, with 0 failures.
+  - **Exclusions held:** after the send I checked who received it. None went to a non-waitlist contact, a flagged address, an applicant, the founder, or anyone without consent.
+  - **The rest:** about 20 a day, so the full list will be reached in about 6 days.
+  - **Deliverability:** SPF and DKIM are verified in Resend, and the founder has added a DMARC record.
+- **Waiting on responses:** confirmation rate, survey completion and beta candidates will be added here as people respond, whatever the numbers turn out to be.
 - **Not yet:** acquisition tests, a winner for the A/B test, and the survey-driven feedback loop all need traffic and answers first.
 
 ## What I'd point a hiring manager to
